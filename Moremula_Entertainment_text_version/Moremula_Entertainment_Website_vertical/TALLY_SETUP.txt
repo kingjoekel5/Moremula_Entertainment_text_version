@@ -1,0 +1,64 @@
+MOREMULA ENTERTAINMENT — TALLY + GOOGLE SHEETS BOOKING SETUP
+
+IMPORTANT
+- This version does NOT use Google Apps Script.
+- Tally receives the website booking form submissions.
+- Tally's free Google Sheets integration adds each completed submission as a new row.
+- Tally's free self-email notifications send an alert to the email address used as the Tally form owner's account email. Use moremulaentertainment@gmail.com for the Tally account.
+- Google Sheets and email alerts require you to connect and authorize your own Google/Tally accounts. This ZIP cannot sign in to those accounts for you.
+
+PART 1 — CREATE THE TALLY FORM
+1. Open https://tally.so/ and create/sign in to a Tally account using moremulaentertainment@gmail.com.
+2. Create a new form named: Moremula Entertainment — Studio Booking Request.
+3. Add these questions (mark the first six as required):
+   - Full name (Short answer)
+   - Phone / WhatsApp number (Short answer)
+   - Email address (Email)
+   - What would you like to book? (Dropdown): Vocal recording; Music production; Beat making; Rehearsal session; Live / solo performance; Mixing and mastering; Jingle production; Other / not sure yet
+   - Preferred date (Date)
+   - Preferred start time (Short answer or time question, if available)
+   - Estimated session length (Dropdown): Not sure yet; 1 hour; 2 hours; 3 hours; 4 hours; More than 4 hours
+   - Additional details (Long answer)
+4. Add a final note: "This is a booking request, not a confirmed reservation. Moremula Entertainment will contact you to confirm availability and any costs before payment."
+5. Publish the form.
+
+PART 2 — CONNECT GOOGLE SHEETS
+1. In the published Tally form, open Integrations.
+2. Find Google Sheets and click Connect.
+3. Sign in with moremulaentertainment@gmail.com and approve the Google Sheets access request.
+4. Create a new spreadsheet named: Moremula Entertainment - Studio Bookings (or select an existing booking spreadsheet).
+5. Save the integration. Tally should add a new row to the sheet for each completed submission.
+
+PART 3 — TURN ON EMAIL NOTIFICATIONS
+1. Open the Tally form's Settings tab.
+2. Find Email notifications.
+3. Turn on Self email notifications.
+4. Confirm the notification recipient is moremulaentertainment@gmail.com (the form owner's account email by default).
+5. Save the settings. The free self-notification email includes the answers submitted by the customer.
+
+PART 4 — EMBED THE FORM IN THE WEBSITE
+1. In Tally, open Share and choose the Standard embed option.
+2. If available, set a transparent background, hide the form title, and enable dynamic height. Copy the embed URL (the URL begins https://tally.so/embed/...).
+3. Open this website folder in VS Code.
+4. Open booking.js.
+5. Replace PASTE_YOUR_TALLY_EMBED_URL_HERE in the MOREMULA_TALLY_EMBED_URL line with the full Tally embed URL. Keep the quotation marks.
+6. Save the file, then test booking.html using Live Server.
+
+PART 5 — TEST BEFORE GOING LIVE
+1. Publish the Tally form and make sure the Google Sheets integration is connected and self email notifications are on.
+2. Open the website booking page and submit one test request using contact details you can access.
+3. Confirm the test row appears in the Google Sheet and the email arrives at moremulaentertainment@gmail.com. Check Spam/Junk if needed.
+4. Delete the test response from Tally and the test row from the spreadsheet if you do not want to keep them.
+5. Test once on a phone and once on a computer.
+
+TROUBLESHOOTING
+- If the booking page still shows the setup notice, the Tally embed URL has not been pasted correctly into booking.js.
+- If the form appears but submissions do not reach Sheets, open Tally > Integrations > Google Sheets and check the connection/sync status.
+- If email alerts do not arrive, check Tally Settings > Email notifications and the Spam/Junk folder.
+- If the form is too tall or has an inner scrollbar, return to Tally Share > Embed, enable dynamic height if offered, copy the updated embed code/URL, and update booking.js.
+- A successful form submission is only a booking request. Moremula Entertainment must contact the customer to confirm availability and costs.
+
+REFERENCE GUIDES
+Tally Google Sheets integration: https://tally.so/help/google-sheets-integration
+Tally email notifications: https://tally.so/help/self-email-notifications
+Tally website embed: https://tally.so/help/embed-your-form

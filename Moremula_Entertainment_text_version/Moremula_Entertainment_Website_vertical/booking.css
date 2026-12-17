@@ -1,0 +1,81 @@
+.booking-page {
+  min-height: calc(100vh - 82px);
+  padding: 76px 10% 90px;
+  background: radial-gradient(ellipse at 85% 8%, #392047 0, transparent 38%), var(--bg);
+}
+.booking-hero { max-width: 760px; margin: 0 auto 42px; text-align: center; }
+.booking-hero h1 { font: 700 clamp(42px, 6vw, 68px)/1.04 'Space Grotesk', sans-serif; letter-spacing: -2px; margin: 0; }
+.booking-hero h1 em { color: var(--gold); font-style: normal; }
+.booking-intro { max-width: 620px; margin: 20px auto 0; color: var(--muted); line-height: 1.8; }
+.booking-card { max-width: 900px; margin: 0 auto; padding: clamp(24px, 5vw, 48px); background: #1b1027; border: 1px solid #ffffff18; box-shadow: 0 24px 80px #0005; }
+.booking-card-heading { margin-bottom: 30px; }
+.booking-card-heading .eyebrow { margin-bottom: 10px; }
+.booking-card-heading h2 { font: 700 clamp(30px, 4vw, 42px)/1.1 'Space Grotesk', sans-serif; letter-spacing: -1px; }
+.booking-card-heading > p:last-child { color: var(--muted); line-height: 1.7; margin: 12px 0 0; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 18px; }
+.form-field { display: flex; flex-direction: column; gap: 9px; min-width: 0; }
+.form-field label { color: #f7f3fa; font-size: 13px; font-weight: 700; }
+.form-field label span { color: var(--gold); }
+.form-field input, .form-field select, .form-field textarea { width: 100%; min-height: 49px; border: 1px solid #ffffff2b; border-radius: 3px; background: #10091a; color: #f7f3fa; padding: 13px 14px; font: 14px 'DM Sans', sans-serif; outline: none; }
+.form-field textarea { resize: vertical; min-height: 125px; line-height: 1.6; }
+.form-field input:focus, .form-field select:focus, .form-field textarea:focus { border-color: var(--gold); box-shadow: 0 0 0 2px #f2bd4320; }
+.form-field input::placeholder, .form-field textarea::placeholder { color: #8f8299; }
+.form-field select:invalid { color: #8f8299; }
+.form-field-wide { grid-column: 1 / -1; }
+.form-honey { position: absolute; left: -5000px; width: 1px; height: 1px; }
+.form-note { color: #b8adbf; font-size: 12px; line-height: 1.7; margin: 24px 0 18px; }
+.submit-booking { border: 0; cursor: pointer; font: 700 14px 'DM Sans', sans-serif; }
+.submit-booking:hover { filter: brightness(1.08); }
+.booking-help { max-width: 900px; margin: 26px auto 0; text-align: center; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.booking-help a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+.booking-footer { grid-template-columns: 1.2fr 1fr 1fr; }
+@media (max-width: 700px) {
+  .booking-page { padding: 54px 6% 65px; }
+  .form-grid { grid-template-columns: 1fr; gap: 18px; }
+  .form-field-wide { grid-column: auto; }
+  .booking-card { padding: 25px 20px; }
+  .booking-footer { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 420px) {
+  .booking-footer { grid-template-columns: 1fr; }
+}
+
+.booking-setup-notice { padding: 20px; border: 1px solid #f2bd4360; background: #10091a; color: #f7f3fa; line-height: 1.7; }
+.booking-setup-notice p { margin: 8px 0 0; color: #b8adbf; font-size: 13px; }
+.booking-setup-notice code { color: var(--gold); }
+.tally-frame-wrap { width: 100%; max-height: 100%; box-sizing: border-box; overflow: hidden; border-radius: 6px; background: #1b1027; }
+.tally-frame-wrap iframe { display: block; width: 100%; min-height: 1150px; height: 1150px; border: 0; background: transparent; box-sizing: border-box;}
+.booking-form-fallback { margin: 14px 0 0; color: var(--muted); font-size: 13px; }
+.booking-form-fallback a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+[hidden] { display: none !important; }
+@media (max-width: 700px) { .tally-frame-wrap iframe { min-height: 1350px; height: 1350px; } }
+
+/* Headings – Bebas Neue */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bebas Neue', sans-serif !important;
+}
+
+/* Paragraphs – Poppins */
+p {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+img{
+  margin-bottom: -5%;
+}
+.tally-frame-wrap {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+}
+
+.tally-frame-wrap iframe {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 100% !important;
+    border: 0 !important;
+    box-sizing: border-box;
+}

@@ -1,0 +1,11 @@
+MOREMULA BACKGROUND VIDEO
+
+The opening animation is set up for your video. Before previewing the website, copy your MP4 video from your phone into this website's images folder and keep the exact filename:
+
+MME ADV 1.mp4
+
+The file must be at: images/MME ADV 1.mp4
+
+Do not put the video in the whatsapp-gallery folder. The video plays muted automatically (required by most mobile browsers). If mobile autoplay is blocked, the hero poster image remains visible.
+
+The logo and both welcome lines appear together for 5 seconds, then fade away together as the video starts.

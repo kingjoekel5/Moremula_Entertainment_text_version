@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://kit.fontawesome.com/a74577698d.js" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Request a recording or studio session with Moremula Entertainment in Lagos, Nigeria.">
+  <title>Book a Studio Session | Moremula Entertainment</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" aria-label="Moremula Entertainment home">
+      <img alt="Moremula Entertainment" class="logo" src="images/logo.png">
+    </a>
+    <a class="nav-cta" href="index.html">Back to website</a>
+  </header>
+
+  <main class="booking-page">
+    <section class="booking-hero">
+      <p class="eyebrow">MOREMULA ENTERTAINMENT </p>
+      <h1>Book your<br><em>studio session.</em></h1>
+      <p class="booking-intro">Tell us what you’re planning and when you’d like to come in. Our team will contact you to confirm availability and discuss the details.</p>
+    </section>
+
+    <section class="booking-card" aria-labelledby="booking-title">
+      <div class="booking-card-heading">
+        <p class="eyebrow">LET’S MAKE MUSIC</p>
+        <h2 id="booking-title">Session request</h2>
+        <p>Complete the form below. Your request will be received by Moremula Entertainment. Booking submissions are synced to our Google Sheets booking records.</p>
+      </div>
+
+      <div id="booking-setup-notice" class="booking-setup-notice" role="status" aria-live="polite">
+        <strong>Booking form connection needs one final step.</strong>
+        <p>The Tally booking form is being prepared for display here. If this notice remains visible, check the Tally embed link in <code>booking.js</code>.</p>
+      </div>
+
+      <div class="tally-frame-wrap" id="tally-frame-wrap" hidden>
+        <iframe id="tally-booking-frame" title="Moremula Entertainment studio booking form" loading="lazy" allow="camera; microphone; autoplay; encrypted-media;" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <p class="booking-form-fallback" id="booking-form-fallback" hidden>If the form does not appear, <a id="tally-open-link" href="#" target="_blank" rel="noopener noreferrer">open the booking form in a new tab</a>.</p>
+    </section>
+
+    <p class="booking-help">Prefer to speak with us first? <a href="https://wa.me/2347060708435" target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a> or email <a href="mailto:moremulaentertainment@gmail.com">moremulaentertainment@gmail.com</a>.</p>
+  </main>
+
+  <footer class="site-footer booking-footer">
+    <div class="footer-brand">
+      <strong>MOREMULA <span>ENTERTAINMENT</span></strong>
+      <p>The Lauchpad For Raw Talents</p>
+    </div>
+    <div class="footer-social">
+      <p class="footer-label">FOLLOW MOREMULA</p>
+      <div class="social-links">
+        <a class="social-link" href="https://www.tiktok.com/@moremulaent?lang=en" aria-label="Moremula Entertainment on TikTok" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-tiktok"></i><span>TikTok</span></a>
+        <a class="social-link" href="https://www.facebook.com/moremulaentertainment" aria-label="Moremula Entertainment on Instagram" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-facebook-f"></i><span>Facebook</span></a>
+        <a class="social-link" href="https://www.instagram.com/officialmoremulaent/" aria-label="Moremula Entertainment on Instagram" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a>
+        <a class="social-link" href="https://www.youtube.com/@MoremulaEnt" aria-label="Moremula Entertainment on Instagram" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-youtube"></i><span>YouTube</span></a>
+        <a class="social-link" href="https://x.com/moremulaent" aria-label="Moremula Entertainment on Instagram" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-x-twitter"></i><span>X</span></a>
+
+
+
+      </div>
+    </div>
+    <div class="footer-contact">
+      <p class="footer-label">CONTACT</p>
+      <a href="tel:+2347060708435"><i class="fa-solid fa-phone"></i> 0706 070 8435</a>
+    </div> 
+    <small class="footer-copyright">&copy; <span id="year"></span> Moremula Entertainment</small>
+  </footer>
+  <script src="script.js"></script>
+  <script src="booking.js"></script>
+</body>
+</html>

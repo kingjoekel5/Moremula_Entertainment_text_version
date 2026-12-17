@@ -1,0 +1,20 @@
+MOREMULA ENTERTAINMENT — NEW GALLERY DESIGN
+
+The homepage gallery has a refreshed cinematic design:
+- Large featured photo with rounded frame and gold accents
+- Gradient caption overlay
+- Previous and Next controls
+- Slim slide progress bar and compact slide indicators
+- Mobile responsive layout
+- Automatic photo change every 3 seconds
+- Click photo to open the existing full-screen lightbox
+
+All 10 supplied WhatsApp photos are retained. The hero background image/video, logo,
+homepage sections, and booking page are preserved.
+
+INSTALL
+1. Back up your current website folder.
+2. Extract this ZIP.
+3. Upload/copy the contents of Moremula_Entertainment_Website_vertical to your
+   website root, preserving the folder structure.
+4. Clear browser cache or test in a private/incognito tab.

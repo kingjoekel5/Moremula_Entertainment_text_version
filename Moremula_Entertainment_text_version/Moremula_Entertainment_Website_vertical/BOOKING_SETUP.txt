@@ -1,0 +1,9 @@
+MOREMULA ENTERTAINMENT — BOOKING SETUP
+
+The booking page is connected to the published Tally form: https://tally.so/r/db6Gaq
+The embedded form uses Tally's native Google Sheets integration and the existing self-email notification setting.
+No Google Apps Script is used.
+
+If you replace the Tally form in future, update MOREMULA_TALLY_EMBED_URL in booking.js with its embed URL.
+
+Before publishing, test booking.html and submit one test entry. Confirm it appears in the connected Moremula Entertainment Google Sheet.

@@ -1,0 +1,20 @@
+MOREMULA ENTERTAINMENT — COMPLETE GALLERY SLIDESHOW UPDATE
+
+This package is based on your uploaded original website. It preserves the original
+homepage design, background image, background video, logo, favicon, booking page,
+booking scripts, and setup files.
+
+The homepage gallery is now a 10-photo automatic slideshow using your WhatsApp photos.
+It includes Previous/Next controls, slide dots, touch swipe, and the existing lightbox.
+
+INSTALLATION
+1. Make a backup of your current website folder.
+2. Extract this ZIP.
+3. Upload/copy the contents of the folder Moremula_Entertainment_Website_vertical
+   to your website hosting, preserving the folder structure.
+4. Open index.html with Live Server to test.
+
+BACKGROUND MEDIA
+- images/mme-intro-background.jpg is the hero intro/poster image.
+- images/hero-video.mp4 is the background video.
+Both paths are present in this package and referenced by index.html.

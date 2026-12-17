@@ -1,0 +1,19 @@
+MOREMULA ENTERTAINMENT — HERO WELCOME UPDATE
+
+The hero intro background and video poster now use the image supplied by the user:
+images/hero-welcome.jpg
+
+Hero text:
+Welcome to Moremula Entertainment
+A launchpad for Raw Talents
+
+The hero Book a session and Explore services buttons have been removed.
+The existing hero video sequence, studio slideshow, booking page, and other site
+features are preserved.
+
+INSTALL
+1. Back up your current website folder.
+2. Extract this ZIP.
+3. Upload/copy the contents of Moremula_Entertainment_Website_vertical to your
+   website root, preserving the images folder structure.
+4. Clear browser cache or test in a private/incognito tab.
